@@ -105,3 +105,6 @@ I turn the calendar - set
 27.11.2026 - day off
 28.11.2026 - day off
 29.11.2026 - day off ?
+30.11.2026 - day off
+01.12.2026 - day off
+02.12.2026 - lecture
