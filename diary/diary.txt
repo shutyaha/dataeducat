@@ -108,3 +108,4 @@ I turn the calendar - set
 30.11.2026 - day off
 01.12.2026 - day off
 02.12.2026 - lecture
+03.12.2026 - lecture
