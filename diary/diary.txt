@@ -109,3 +109,6 @@ I turn the calendar - set
 01.12.2026 - day off
 02.12.2026 - lecture
 03.12.2026 - lecture
+04.12.2026 - hw7
+05.12.2026 - hw7
+06.12.2026 - hw8
