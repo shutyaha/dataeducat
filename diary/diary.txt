@@ -113,3 +113,4 @@ I turn the calendar - set
 05.12.2026 - hw7
 06.12.2026 - hw8
 07.12.2026 - hw8
+08.12.2026 - codewars algorithm
